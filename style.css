@@ -1,0 +1,7 @@
+@font-face {
+  font-family: Promt; /* set name */
+  src: url('asset/Prompt-Regular.ttf'); /* url of the font */
+}
+body {
+    font-family: Promt;
+}
